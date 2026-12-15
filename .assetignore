@@ -1,0 +1,10 @@
+worker.js
+wrangler.jsonc
+.git/
+.github/
+.gitignore
+.vscode/
+node_modules/
+.env*
+.dev.vars*
+README.md
